@@ -14,7 +14,7 @@ PaySim is a simulated dataset. The results apply only to this simulation and do 
 
 The dataset is **not** included in this repository because the file is about 493 MB. It is the public PaySim dataset from Kaggle, downloaded on 29 November 2026:
 
-- Source: [paste the Kaggle dataset link here]
+- Source: https://www.kaggle.com/datasets/mtalaltariq/paysim-data/data
 - Original file name on Kaggle: `PS_20174392719_1491204439457_log.csv`
 
 Check values for the downloaded file:
